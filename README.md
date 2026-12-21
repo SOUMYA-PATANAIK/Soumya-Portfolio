@@ -1,32 +1,49 @@
-# React + TypeScript + Vite
+# Soumya Patanaik — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Welcome to my personal portfolio! This website showcases my skills, projects, education and professional experience.
 
-Currently, two official plugins are available:
+## About Me
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+I am Soumya Patanaik, a Computer Science Engineering student at Indore Institute of Science and Technology (IIST), graduating in 2027.
 
-## React Compiler
+I am interested in Python development, backend engineering and building practical applications.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the Oxlint configuration
+- Python
+- FastAPI, Flask
+- Java, C++
+- React, TypeScript, JavaScript
+- HTML, CSS, Bootstrap
+- PostgreSQL, MySQL
+- Docker
+- Git and GitHub
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## Projects
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+1. **Account Management System** — Secure banking and transaction management application.
+2. **DealPulse AI** — B2B sales CRM with lead and follow-up management.
+3. **SentinelX** — AI-powered security operations and incident investigation platform.
+4. **Rapid Reach** — Local service provider management system.
+5. **Blood Donation Management System** — Blood donation management application.
+6. **Air Drawing** — Virtual drawing board controlled using hand gestures.
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Experience
+
+**Python Developer Intern — Brain Inventory**
+
+Working with Python, FastAPI, databases, authentication and backend development.
+
+## Education
+
+**B.Tech — Computer Science Engineering**  
+Indore Institute of Science and Technology (IIST), 2027
+
+## Connect
+
+- GitHub: https://github.com/SOUMYA-PATANAIK
+- Email: soumyapatanaik8@gmail.com
+
+## Portfolio
+
+This repository contains the source code of my personal portfolio website.
